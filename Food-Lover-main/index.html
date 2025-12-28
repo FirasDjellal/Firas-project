@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Food Lover</title>
+    <title>Food Lover - Commandes en ligne</title>
     <!-- Style Link -->
     <link rel="stylesheet" href="./style.css">
     <!-- Fontawsome -->
@@ -18,23 +18,35 @@
 
 <body>
     <!-- Header Start -->
-    <header>
+    <header id="home">
         <div id="navbar">
             <img src="./img/logo.png" alt="Food Lover Logo">
             <nav role="navigation">
                 <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
                     <li><a href="#menu">Menu</a></li>
-                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#order">Commandes</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
         <div class="content">
-            <h1>Welcome To <span class="primary-text"> Food Lover </span> Restaurant</h1>
-            <p>Here you can find Most delicacies food in the world</p>
-            <a href="#contact" class="btn btn-primary">Book a Table</a>
+            <div class="hero-badges">
+                <span class="badge">Nouveau</span>
+                <span class="badge badge-light">Retrait & livraison</span>
+            </div>
+            <h1>Commandez vos plats préférés en ligne avec <span class="primary-text">Food Lover</span></h1>
+            <p>Livraison rapide, retrait au comptoir et offres exclusives préparées par notre équipe.</p>
+            <div class="hero-actions">
+                <a href="#order" class="btn btn-primary">Commander maintenant</a>
+                <a href="#menu" class="btn btn-secondary">Découvrir le menu</a>
+            </div>
+            <ul class="hero-list">
+                <li><i class="fa-solid fa-clock"></i> Prêt en moins de 20 minutes</li>
+                <li><i class="fa-solid fa-leaf"></i> Ingrédients frais sélectionnés</li>
+                <li><i class="fa-solid fa-shield-heart"></i> Paiement sécurisé sur place</li>
+            </ul>
         </div>
     </header>
     <!-- Header End -->
@@ -43,20 +55,18 @@
         <section id="about">
             <div class="container">
                 <div class="title">
-                    <h2>The Food Lover history</h2>
-                    <p>More than 25+ years of experience</p>
+                    <h2>L'histoire de Food Lover</h2>
+                    <p>Une équipe passionnée au service de vos envies</p>
                 </div>
                 <div class="about-content">
                     <div>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur, quibusdam saepe natus
-                            numquam dolorum aliquam ducimus molestias tenetur? Quaerat, atque blanditiis. Debitis
-                            voluptatem
-                            sequi quibusdam nihil eveniet obcaecati soluta rem.</p>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat nesciunt aspernatur earum
-                            sequi
-                            consequatur, quasi iste quod nam esse adipisci neque commodi voluptate deserunt architecto
-                            rerum. Blanditiis labore sed sapiente.</p>
-                        <a href="#" class="btn btn-secondary">LEARN MORE</a>
+                        <p>Depuis plus de 25 ans, nous préparons des plats faits maison qui célèbrent les saveurs du monde.
+                            Notre nouvelle plateforme de commandes vous permet de choisir vos formules, de programmer l'heure
+                            de retrait ou de livraison et de suivre vos instructions en temps réel.</p>
+                        <p>Chaque recette est élaborée avec des produits de saison, des sauces préparées le jour même et des
+                            garnitures généreuses. Laissez-nous vous surprendre avec des plats créatifs qui arrivent encore
+                            chauds à votre porte.</p>
+                        <a href="#order" class="btn btn-secondary">Lancer une commande</a>
                     </div>
                     <img src="./img/about_img.png" alt="Pizza">
                 </div>
@@ -67,32 +77,32 @@
         <section id="offers">
             <div class="container">
                 <div class="title">
-                    <h2>Our Special Offers</h2>
-                    <p>More than 25+ years of experience</p>
+                    <h2>Nos formules phares</h2>
+                    <p>Des portions généreuses prêtes à être livrées ou retirées</p>
                 </div>
                 <div class="offers-items">
-                    <div>
+                    <div class="card">
                         <img src="./img/offer1.png" alt="Quattro Pasta">
                         <div>
-                            <h3>Quattro Pasta</h3>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam, quibusdam.</p>
-                            <p><del>$ 55.00</del> <span class="primary-text">$18.00</span></p>
+                            <h3>Pâtes quattro</h3>
+                            <p>Une base crémeuse, quatre fromages affinés et du basilic frais.</p>
+                            <p><del>19 €</del> <span class="primary-text">14 €</span></p>
                         </div>
                     </div>
-                    <div>
+                    <div class="card">
                         <img src="./img/offer2.png" alt="Vegertarian Pasta">
                         <div>
-                            <h3>Vegertarian Pasta</h3>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam, quibusdam.</p>
-                            <p><del>$ 55.00</del> <span class="primary-text">$18.00</span></p>
+                            <h3>Bol végétarien</h3>
+                            <p>Quinoa aux légumes rôtis, sauce tahini citronnée et herbes.</p>
+                            <p><del>17 €</del> <span class="primary-text">13 €</span></p>
                         </div>
                     </div>
-                    <div>
-                        <img src="./img/offer3.png" alt="Quattro Pasta">
+                    <div class="card">
+                        <img src="./img/offer3.png" alt="Gluten Free Pasta">
                         <div>
-                            <h3>Gluten-Free Pasta</h3>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam, quibusdam.</p>
-                            <p><del>$ 55.00</del> <span class="primary-text">$18.00</span></p>
+                            <h3>Pâtes sans gluten</h3>
+                            <p>Pâtes de maïs, sauce tomate maison et huile d'olive fruitée.</p>
+                            <p><del>18 €</del> <span class="primary-text">14 €</span></p>
                         </div>
                     </div>
                 </div>
@@ -103,51 +113,51 @@
         <section id="menu">
             <div class="container">
                 <div class="title">
-                    <h2>Our Special Menu</h2>
-                    <p>Order two and get third for free</p>
+                    <h2>Menu à la carte</h2>
+                    <p>Composez votre repas, nous préparons et nous expédions</p>
                 </div>
                 <div class="menu-items">
                     <div class="menu-items-left">
                         <div class="menu-item">
                             <img src="./img/food1.png" alt="LASAL Cheese">
                             <div>
-                                <h3>LASAL CHEESE <span class="primary-text">$18.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Lasal cheese <span class="primary-text">12 €</span></h3>
+                                <p>Fromage fondu maison, tomates confites et focaccia toastée.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food2.png" alt="JUMBO CRAB SHRIMP">
                             <div>
-                                <h3>JUMBO CRAB SHRIMP <span class="primary-text">$24.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Jumbo crab shrimp <span class="primary-text">19 €</span></h3>
+                                <p>Crevettes géantes au beurre citronné, ail rôti et origan.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food3.png" alt="KOKTAIL JUCIE">
                             <div>
-                                <h3>KOKTAIL JUCIE <span class="primary-text">$12.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Koktail jucie <span class="primary-text">7 €</span></h3>
+                                <p>Jus pressé minute: orange, carotte, gingembre et miel local.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food4.png" alt="CAPO STEAK">
                             <div>
-                                <h3>CAPO STEAK <span class="primary-text">$60.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Capo steak <span class="primary-text">26 €</span></h3>
+                                <p>Faux-filet maturé 21 jours, sauce poivre vert et pommes grenaille.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food5.png" alt="ORGANIC FRUIT SALAD">
                             <div>
-                                <h3>ORGANIC FRUIT SALAD <span class="primary-text">$8.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Salade de fruits bio <span class="primary-text">8 €</span></h3>
+                                <p>Mangue, ananas, grenade et sirop léger à la fleur d'oranger.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food6.png" alt="CHEESE PIZZA">
                             <div>
-                                <h3>CHEESE PIZZA <span class="primary-text">$18.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Pizza fromage <span class="primary-text">14 €</span></h3>
+                                <p>Mozzarella fior di latte, parmesan affiné et huile d'olive.</p>
                             </div>
                         </div>
                     </div>
@@ -155,74 +165,166 @@
                         <div class="menu-item">
                             <img src="./img/food7.jpeg" alt="KOFTA MEAT">
                             <div>
-                                <h3>KOFTA MEAT <span class="primary-text">$40.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Kofta meat <span class="primary-text">17 €</span></h3>
+                                <p>Boulettes d'agneau épicées, sauce yaourt menthe, pain pita chaud.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food8.jpeg" alt="SPANISH PIES">
                             <div>
-                                <h3>SPANISH PIES <span class="primary-text">$14.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Spanish pies <span class="primary-text">11 €</span></h3>
+                                <p>Empanadas croustillantes, farce aux légumes fumés et cheddar.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food9.jpeg" alt="CHEESE TOST">
                             <div>
-                                <h3>CHEESE TOST <span class="primary-text">$6.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Cheese tost <span class="primary-text">6 €</span></h3>
+                                <p>Toast brioché, cheddar fondu et pickles maison.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food10.jpeg" alt="FRUIT SALAD">
                             <div>
-                                <h3>FRUIT SALAD <span class="primary-text">$14.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Fruit salad <span class="primary-text">9 €</span></h3>
+                                <p>Fruits de saison, crumble noisette et crème légère vanillée.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food11.jpeg" alt="CHICKEN SHAWARMA">
                             <div>
-                                <h3>CHICKEN SHAWARMA <span class="primary-text">$20.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Chicken shawarma <span class="primary-text">13 €</span></h3>
+                                <p>Émincé de poulet mariné, légumes grillés et sauce tahini.</p>
                             </div>
                         </div>
                         <div class="menu-item">
                             <img src="./img/food12.jpeg" alt="MEGA CHEESE PIZZA">
                             <div>
-                                <h3>MEGA CHEESE PIZZA <span class="primary-text">$30.00</span></h3>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+                                <h3>Mega cheese pizza <span class="primary-text">19 €</span></h3>
+                                <p>4 fromages affinés, pâte fine croustillante et huile piquante.</p>
                             </div>
                         </div>
                     </div>
                 </div>
-                <button class="btn btn-third"><a href="#">EXPLORE FULL MENU</a></button>
+                <button class="btn btn-third"><a href="#order">Commander ces plats</a></button>
             </div>
         </section>
         <!-- Menu Section End -->
+        <!-- Steps Section Start -->
+        <section id="how-it-works">
+            <div class="container">
+                <div class="title">
+                    <h2>Comment ça marche ?</h2>
+                    <p>Un parcours simple pour récupérer vos plats préférés</p>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-icon"><i class="fa-solid fa-list"></i></div>
+                        <h3>Choisissez</h3>
+                        <p>Sélectionnez vos entrées, plats, desserts et boissons en quelques clics.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                        <h3>Planifiez</h3>
+                        <p>Indiquez l'heure souhaitée et optez pour la livraison ou le retrait.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon"><i class="fa-solid fa-box"></i></div>
+                        <h3>Récupérez</h3>
+                        <p>Nous préparons votre commande et vous tenons informé jusqu'à la remise.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Steps Section End -->
+        <!-- Order Section Start -->
+        <section id="order">
+            <div class="container order-grid">
+                <div class="order-copy">
+                    <div class="title">
+                        <h2>Passer une commande</h2>
+                        <p>Précisez vos préférences, nous nous occupons du reste</p>
+                    </div>
+                    <ul class="order-perks">
+                        <li><i class="fa-solid fa-bolt"></i> Confirmation immédiate par e-mail</li>
+                        <li><i class="fa-solid fa-truck"></i> Livraison locale en 30 à 40 minutes</li>
+                        <li><i class="fa-solid fa-gift"></i> Réductions automatiques sur les menus duo</li>
+                        <li><i class="fa-solid fa-receipt"></i> Facture détaillée remise à la livraison</li>
+                    </ul>
+                </div>
+                <form class="order-form">
+                    <div class="form-row">
+                        <label for="order-name">Nom complet</label>
+                        <input type="text" id="order-name" name="name" placeholder="Ex : Léa Martin" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="order-email">Adresse e-mail</label>
+                        <input type="email" id="order-email" name="email" placeholder="vous@example.com" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="order-phone">Téléphone</label>
+                        <input type="tel" id="order-phone" name="phone" placeholder="06 12 34 56 78" required>
+                    </div>
+                    <div class="form-row two-cols">
+                        <div>
+                            <label for="order-date">Date</label>
+                            <input type="date" id="order-date" name="date" required>
+                        </div>
+                        <div>
+                            <label for="order-time">Heure</label>
+                            <input type="time" id="order-time" name="time" required>
+                        </div>
+                    </div>
+                    <div class="form-row two-cols">
+                        <div>
+                            <label for="order-type">Mode</label>
+                            <select id="order-type" name="mode" required>
+                                <option value="">Choisir une option</option>
+                                <option value="delivery">Livraison</option>
+                                <option value="pickup">Retrait sur place</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="order-people">Nombre de personnes</label>
+                            <input type="number" id="order-people" name="people" min="1" value="2">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <label for="order-selection">Sélection de plats</label>
+                        <textarea id="order-selection" name="selection" rows="3" placeholder="Ex : 2x Pizza fromage, 1x Bol végétarien, 3x Koktail jucie" required></textarea>
+                    </div>
+                    <div class="form-row">
+                        <label for="order-notes">Instructions particulières</label>
+                        <textarea id="order-notes" name="notes" rows="3" placeholder="Allergies, options sans gluten, codes d'accès..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-third">Valider la commande</button>
+                </form>
+            </div>
+        </section>
+        <!-- Order Section End -->
         <!-- Daytime section start-->
         <section id="daytime">
             <div class="container">
                 <div class="daytime-items">
                     <div class="daytime-item">
                         <img src="./img/breckfastIcon.png" alt="Breakfast">
-                        <h3>Breakfast</h3>
-                        <p>8:00 am to 10:00 am</p>
+                        <h3>Petit-déjeuner</h3>
+                        <p>8h00 à 10h00</p>
                     </div>
                     <div class="daytime-item">
                         <img src="./img/lunchIcon.png" alt="Lunch">
-                        <h3>Lunch</h3>
-                        <p>4:00 pm to 7:00 pm</p>
+                        <h3>Déjeuner</h3>
+                        <p>12h00 à 14h30</p>
                     </div>
                     <div class="daytime-item">
                         <img src="./img/dinnerIcon.png" alt="Dinner">
-                        <h3>Dinner</h3>
-                        <p>9:00 pm to 1:00 Am</p>
+                        <h3>Dîner</h3>
+                        <p>19h00 à 00h30</p>
                     </div>
                     <div class="daytime-item">
                         <img src="./img/dessertIcon.png" alt="dessert">
-                        <h3>Dessert</h3>
-                        <p>All day</p>
+                        <h3>Desserts</h3>
+                        <p>À toute heure</p>
                     </div>
                 </div>
             </div>
@@ -231,7 +333,7 @@
         <!-- Gallery Section Start -->
         <section id="gallery">
             <div class="container">
-                <h2>Our Food Gallery</h2>
+                <h2>Nos plats en images</h2>
                 <div class="img-gallery">
                     <img src="./img/gallery1.jpeg" alt="gallery1">
                     <img src="./img/gallery2.jpeg" alt="gallery2">
@@ -249,29 +351,29 @@
                 <div class="contact-content">
                     <div class="contact-info">
                         <div>
-                            <h3>ADDRESS</h3>
-                            <p><i class="fa-solid fa-location-dot"></i> Hosary Mosque, 6 October, Egypt</p>
-                            <p><i class="fa-solid fa-phone"></i> Phone: 123456789</p>
-                            <p><i class="fa-regular fa-envelope"></i> support@foodlover.com</p>
+                            <h3>Adresse</h3>
+                            <p><i class="fa-solid fa-location-dot"></i> 12 avenue des Saveurs, 75000 Paris</p>
+                            <p><i class="fa-solid fa-phone"></i> Téléphone : 01 23 45 67 89</p>
+                            <p><i class="fa-regular fa-envelope"></i> service@foodlover.fr</p>
                         </div>
                         <div>
-                            <h3>WORKING HOURS</h3>
-                            <p>8:00 am to 11:00 pm on Weekdays</p>
-                            <p>11:00 am to 1:00 Am on Weekends</p>
+                            <h3>Horaires</h3>
+                            <p>8h00 à 22h00 du lundi au vendredi</p>
+                            <p>10h00 à 00h00 le week-end</p>
                         </div>
                         <div>
-                            <h3>FOLLOW US</h3>
+                            <h3>Suivez-nous</h3>
                             <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
                             <a href="#"><i class="fa-brands fa-twitter"></i></a>
                             <a href="#"><i class="fa-brands fa-instagram"></i></a>
                         </div>
                     </div>
                     <form>
-                        <input type="text" name="Name" id="name" placeholder="Full Name">
-                        <input type="email" name="email" id="email" placeholder="Email Address">
-                        <input type="text" name="subject" id="subject" placeholder="Subject">
-                        <textarea name="message" id="message" cols="30" rows="5" placeholder="Message"></textarea>
-                        <button type="submit" class="btn btn-third">SEND MESSAGE</button>
+                        <input type="text" name="Name" id="name" placeholder="Nom complet">
+                        <input type="email" name="email" id="email" placeholder="Adresse e-mail">
+                        <input type="text" name="subject" id="subject" placeholder="Sujet">
+                        <textarea name="message" id="message" cols="30" rows="5" placeholder="Votre message"></textarea>
+                        <button type="submit" class="btn btn-third">Envoyer</button>
                     </form>
                 </div>
             </div>
